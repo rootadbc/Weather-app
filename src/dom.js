@@ -44,7 +44,7 @@ export function render(data) {
   const t = unit === "C" ? current.tempC : toF(current.tempC);
 
   // Put the weather on the page
-  $("#result").innerHTML = `
+    $("#result").innerHTML = `
     <h2>${current.place}</h2>
     <div class="icon">${iconOf(current.icon)}</div>
     <div class="temp">${fmt(current.tempC)}<small>${unit}</small></div>
@@ -58,13 +58,9 @@ export function render(data) {
       <span>🌇 ${current.sunset}</span>
     </div>
     <div class="forecast">
-      ${current.days
-        .map(
-          (d) => `
+      ${current.days.map((d) => `
         <div><b>${d.day}</b><span>${iconOf(d.icon)}</span>
-        <small>${fmt(d.maxC)} / ${fmt(d.minC)}</small></div>`,
-        )
-        .join("")}
+        <small>${fmt(d.maxC)} / ${fmt(d.minC)}</small></div>`).join("")}
     </div>`;
 
   // Store the icon on <body> so CSS can restyle the page
