@@ -66,8 +66,29 @@ body {
 }
 #unit:hover { background: rgb(255 255 255 / 0.2); }
 
-/* Weather themes: data-weather is set by dom.js */
-body[data-weather*="clear"] { background: linear-gradient(135deg, #f7971e, #ffd200); }
-body[data-weather*="cloud"] { background: linear-gradient(135deg, #606c88, #3f4c6b); }
-body[data-weather*="rain"]  { background: linear-gradient(135deg, #373b44, #4286f4); }
-body[data-weather*="snow"]  { background: linear-gradient(135deg, #83a4d4, #b6fbff); color: #123; }
+/* Weather themes: set from the API's icon name */
+body[data-weather*="clear"]   { background: linear-gradient(135deg, #f7971e, #ffd200); }
+body[data-weather*="cloud"]   { background: linear-gradient(135deg, #757f9a, #d7dde8); }
+body[data-weather*="fog"]     { background: linear-gradient(135deg, #bdc3c7, #2c3e50); }
+body[data-weather*="wind"]    { background: linear-gradient(135deg, #74ebd5, #acb6e5); }
+body[data-weather*="showers"],
+body[data-weather*="rain"]    { background: linear-gradient(135deg, #373b44, #4286f4); }
+body[data-weather*="thunder"] { background: linear-gradient(135deg, #0f0c29, #5a3f8f); }
+body[data-weather*="snow"],
+body[data-weather*="sleet"],
+body[data-weather*="hail"]    { background: linear-gradient(135deg, #83a4d4, #b6fbff); }
+/* Night overrides everything above */
+body[data-weather$="night"]   { background: linear-gradient(135deg, #0f2027, #2c5364); }
+
+/* Result card details */
+#result .icon { font-size: 4rem; line-height: 1.2; }
+#result .temp { font-size: 3.5rem; font-weight: 700; }
+#result .temp small { font-size: 1.2rem; margin-left: 0.2rem; }
+#result .cond { opacity: 0.9; margin-bottom: 1rem; }
+.stats {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 0.4rem; font-size: 0.9rem; margin-bottom: 1rem;
+}
+.forecast { display: flex; justify-content: space-between; gap: 0.3rem; }
+.forecast div { display: flex; flex-direction: column; align-items: center; font-size: 0.8rem; }
+.forecast span { font-size: 1.6rem; }

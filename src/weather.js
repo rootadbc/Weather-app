@@ -27,14 +27,25 @@ export async function getWeather(location) {
 
 // Pulls out the relevant data from the API response
 export function processWeather(data) {
-  const now = data.currentConditions; // weather right now
+  const now = data.currentConditions;
   return {
     place: data.resolvedAddress,
     conditions: now.conditions,
-    icon: now.icon,
+    icon: now.icon,                 // e.g. "rain", "clear-night"
     tempC: now.temp,
+    feelsC: now.feelslike,
     humidity: now.humidity,
     wind: now.windspeed,
+    uv: now.uvindex,
+    sunrise: now.sunrise.slice(0, 5), // "06:32:10" -> "06:32"
+    sunset: now.sunset.slice(0, 5),
     description: data.description,
+    // next 5 days (skip today at index 0)
+    days: data.days.slice(1, 6).map((d) => ({
+      day: new Date(d.datetime).toLocaleDateString("en", { weekday: "short" }),
+      icon: d.icon,
+      maxC: d.tempmax,
+      minC: d.tempmin,
+    })),
   };
 }
