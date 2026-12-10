@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather app</title>
+  </head>
+  <body>
+    <form id="search">
+      <input name="location" placeholder="City" required />
+      <!-- "name" is how JS reads it -->
+      <button>Search</button>
+      <!-- submits the form -->
+    </form>
+    <p id="loading" hidden>Loading...</p>
+    <!-- hidden until a fetch starts -->
+    <p id="error"></p>
+    <!-- error messages go here -->
+    <main id="result"></main>
+    <!-- weather is drawn here -->
+    <button id="unit">°C</button>
+    <!-- unit toggle -->
+  </body>
+</html>

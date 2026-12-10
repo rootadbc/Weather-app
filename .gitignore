@@ -1,0 +1,7 @@
+// here - adding files to ignore
+
+# Ignore node_modules
+node_modules/   
+# Ignore log files
+*.log
+dist/
