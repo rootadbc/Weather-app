@@ -2,7 +2,7 @@
 
 A responsive weather application that returns current conditions and a multi-day forecast for any location, with a Celsius/Fahrenheit toggle. Built as part of [The Odin Project](https://www.theodinproject.com/lessons/node-path-javascript-weather-app) JavaScript curriculum.
 
-**Live demo:** [https://rootadbc.github.io/Weather-app/](https://rootadbc.github.io/Weather-app/)
+**Live demo:** [**Live demo**](https://rootadbc.github.io/Weather-app/)
 
 ## Features
 
