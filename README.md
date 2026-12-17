@@ -17,7 +17,7 @@ JavaScript (ES modules, async/await), Webpack, [Visual Crossing Weather API](htt
 
 ## Getting Started
 
-    git clone [https://github.com/rootadbc/Weather-app.git](https://github.com/rootadbc/Weather-app.git)
+    git clone https://github.com/rootadbc/Weather-app.git
     cd Weather-app
     npm install
     npm run dev
